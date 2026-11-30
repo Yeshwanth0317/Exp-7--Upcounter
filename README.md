@@ -19,10 +19,14 @@ else if (en) count <= count + 1;   // increments, wraps 1111 -> 0000
 else count <= count;                // holds present value
 
 ## Design / RTL Program
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/bb067576-5702-4d3a-b3cc-0ba721a2d8ea" />
+
 
 
 
 ## Testbench Program
+<img width="1600" height="894" alt="image" src="https://github.com/user-attachments/assets/83ed63f7-83f6-458c-84b3-a5ccc175f1ea" />
+
 
 
 
@@ -88,6 +92,8 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+<img width="1600" height="844" alt="image" src="https://github.com/user-attachments/assets/ace8500d-8838-4a70-8a52-a8d20196cdfc" />
+
 
 
 
